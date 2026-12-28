@@ -1,0 +1,58 @@
+[
+  {
+    "client": 1,
+    "endpoint_version": 1,
+    "operation": "create",
+    "http_status": 201,
+    "client_compatible": true
+  },
+  {
+    "client": 1,
+    "endpoint_version": 1,
+    "operation": "read",
+    "http_status": 200,
+    "client_compatible": true
+  },
+  {
+    "client": 1,
+    "endpoint_version": 2,
+    "operation": "create",
+    "http_status": 422,
+    "client_compatible": false
+  },
+  {
+    "client": 1,
+    "endpoint_version": 2,
+    "operation": "read",
+    "http_status": 200,
+    "client_compatible": false
+  },
+  {
+    "client": 2,
+    "endpoint_version": 1,
+    "operation": "create",
+    "http_status": 422,
+    "client_compatible": false
+  },
+  {
+    "client": 2,
+    "endpoint_version": 1,
+    "operation": "read",
+    "http_status": 200,
+    "client_compatible": false
+  },
+  {
+    "client": 2,
+    "endpoint_version": 2,
+    "operation": "create",
+    "http_status": 201,
+    "client_compatible": true
+  },
+  {
+    "client": 2,
+    "endpoint_version": 2,
+    "operation": "read",
+    "http_status": 200,
+    "client_compatible": true
+  }
+]

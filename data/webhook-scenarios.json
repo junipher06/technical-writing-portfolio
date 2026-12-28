@@ -1,0 +1,84 @@
+[
+  {
+    "scenario": "valid",
+    "status": 202,
+    "result": {
+      "result": "accepted"
+    }
+  },
+  {
+    "scenario": "invalid_signature",
+    "status": 401,
+    "result": {
+      "result": "invalid_signature"
+    }
+  },
+  {
+    "scenario": "changed_body",
+    "status": 401,
+    "result": {
+      "result": "invalid_signature"
+    }
+  },
+  {
+    "scenario": "duplicate",
+    "status": 202,
+    "result": {
+      "result": "duplicate"
+    }
+  },
+  {
+    "scenario": "malformed_payload",
+    "status": 400,
+    "result": {
+      "result": "invalid_payload"
+    }
+  },
+  {
+    "scenario": "delayed_replay",
+    "status": 401,
+    "result": {
+      "result": "expired_timestamp"
+    }
+  },
+  {
+    "scenario": "processing_failure_recovery",
+    "result": "failed -> pending -> done"
+  },
+  {
+    "scenario": "restart_duplicate",
+    "status": 202,
+    "result": {
+      "result": "duplicate"
+    }
+  },
+  {
+    "scenario": "16_concurrent_duplicates",
+    "effects": 1,
+    "statuses": [
+      202,
+      202,
+      202,
+      202,
+      202,
+      202,
+      202,
+      202,
+      202,
+      202,
+      202,
+      202,
+      202,
+      202,
+      202,
+      202
+    ]
+  },
+  {
+    "scenario": "persistence_failure",
+    "status": 503,
+    "result": {
+      "result": "storage_unavailable"
+    }
+  }
+]

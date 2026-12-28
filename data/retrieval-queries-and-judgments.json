@@ -1,0 +1,482 @@
+[
+  {
+    "id": "D01",
+    "split": "development",
+    "query": "create a task",
+    "relevant": [
+      "P01"
+    ]
+  },
+  {
+    "id": "T01",
+    "split": "test",
+    "query": "How do I add a new work item?",
+    "relevant": [
+      "P01"
+    ]
+  },
+  {
+    "id": "T02",
+    "split": "test",
+    "query": "What happens if I submit the same task twice?",
+    "relevant": [
+      "P01"
+    ]
+  },
+  {
+    "id": "D02",
+    "split": "development",
+    "query": "list tasks limit",
+    "relevant": [
+      "P02"
+    ]
+  },
+  {
+    "id": "T03",
+    "split": "test",
+    "query": "How can I retrieve the next page of work?",
+    "relevant": [
+      "P02"
+    ]
+  },
+  {
+    "id": "T04",
+    "split": "test",
+    "query": "Why is my task list not ordered by when I added tasks?",
+    "relevant": [
+      "P02"
+    ]
+  },
+  {
+    "id": "D03",
+    "split": "development",
+    "query": "retrieve task UUID",
+    "relevant": [
+      "P03"
+    ]
+  },
+  {
+    "id": "T05",
+    "split": "test",
+    "query": "Why does a malformed task identifier return a different error from an absent task?",
+    "relevant": [
+      "P03"
+    ]
+  },
+  {
+    "id": "T06",
+    "split": "test",
+    "query": "How do I look up one work item by identifier?",
+    "relevant": [
+      "P03"
+    ]
+  },
+  {
+    "id": "D04",
+    "split": "development",
+    "query": "patch title",
+    "relevant": [
+      "P04"
+    ]
+  },
+  {
+    "id": "T07",
+    "split": "test",
+    "query": "Can I change a task name without changing its progress?",
+    "relevant": [
+      "P04"
+    ]
+  },
+  {
+    "id": "T08",
+    "split": "test",
+    "query": "Why does an empty patch body fail?",
+    "relevant": [
+      "P04"
+    ]
+  },
+  {
+    "id": "D05",
+    "split": "development",
+    "query": "delete task",
+    "relevant": [
+      "P05"
+    ]
+  },
+  {
+    "id": "T09",
+    "split": "test",
+    "query": "Can I undo the removal of a work item?",
+    "relevant": [
+      "P05"
+    ]
+  },
+  {
+    "id": "T10",
+    "split": "test",
+    "query": "Why does deleting the same identifier a second time return 404?",
+    "relevant": [
+      "P05"
+    ]
+  },
+  {
+    "id": "D06",
+    "split": "development",
+    "query": "start pending running",
+    "relevant": [
+      "P06"
+    ]
+  },
+  {
+    "id": "T11",
+    "split": "test",
+    "query": "Does starting a task execute its description?",
+    "relevant": [
+      "P06"
+    ]
+  },
+  {
+    "id": "T12",
+    "split": "test",
+    "query": "Why can I not start a task that is already running?",
+    "relevant": [
+      "P06"
+    ]
+  },
+  {
+    "id": "D07",
+    "split": "development",
+    "query": "complete running done",
+    "relevant": [
+      "P07"
+    ]
+  },
+  {
+    "id": "T13",
+    "split": "test",
+    "query": "Can I finish work before starting it?",
+    "relevant": [
+      "P07"
+    ]
+  },
+  {
+    "id": "T14",
+    "split": "test",
+    "query": "How do I reopen a completed task?",
+    "relevant": [
+      "P07"
+    ]
+  },
+  {
+    "id": "D08",
+    "split": "development",
+    "query": "bearer authentication read token",
+    "relevant": [
+      "P08"
+    ]
+  },
+  {
+    "id": "T15",
+    "split": "test",
+    "query": "Why can my credential read tasks but not edit them?",
+    "relevant": [
+      "P08"
+    ]
+  },
+  {
+    "id": "T16",
+    "split": "test",
+    "query": "Which header supplies access to the task API?",
+    "relevant": [
+      "P08"
+    ]
+  },
+  {
+    "id": "D09",
+    "split": "development",
+    "query": "v2 migration summary state",
+    "relevant": [
+      "P09"
+    ]
+  },
+  {
+    "id": "T17",
+    "split": "test",
+    "query": "Must I rewrite stored tasks when upgrading the API?",
+    "relevant": [
+      "P09"
+    ]
+  },
+  {
+    "id": "T18",
+    "split": "test",
+    "query": "What replaced the pending status in the new interface?",
+    "relevant": [
+      "P09"
+    ]
+  },
+  {
+    "id": "D10",
+    "split": "development",
+    "query": "webhook signature raw body",
+    "relevant": [
+      "P10"
+    ]
+  },
+  {
+    "id": "T19",
+    "split": "test",
+    "query": "Why does reformatting signed JSON break event validation?",
+    "relevant": [
+      "P10"
+    ]
+  },
+  {
+    "id": "T20",
+    "split": "test",
+    "query": "Which bytes must the event authentication code cover?",
+    "relevant": [
+      "P10"
+    ]
+  },
+  {
+    "id": "D11",
+    "split": "development",
+    "query": "webhook receipt 202",
+    "relevant": [
+      "P11"
+    ]
+  },
+  {
+    "id": "T21",
+    "split": "test",
+    "query": "Does an accepted event mean its side effect has already happened?",
+    "relevant": [
+      "P11"
+    ]
+  },
+  {
+    "id": "T22",
+    "split": "test",
+    "query": "When should an event sender retry after a database failure?",
+    "relevant": [
+      "P11"
+    ]
+  },
+  {
+    "id": "D12",
+    "split": "development",
+    "query": "event duplicate digest",
+    "relevant": [
+      "P12"
+    ]
+  },
+  {
+    "id": "T23",
+    "split": "test",
+    "query": "What if the same event identifier arrives with different content?",
+    "relevant": [
+      "P12"
+    ]
+  },
+  {
+    "id": "T24",
+    "split": "test",
+    "query": "How does repeated delivery avoid repeating the local side effect?",
+    "relevant": [
+      "P12"
+    ]
+  },
+  {
+    "id": "D13",
+    "split": "development",
+    "query": "failed webhook recover",
+    "relevant": [
+      "P13"
+    ]
+  },
+  {
+    "id": "T25",
+    "split": "test",
+    "query": "Why does resending an accepted failed event not process it again?",
+    "relevant": [
+      "P13"
+    ]
+  },
+  {
+    "id": "T26",
+    "split": "test",
+    "query": "How do I return an inbox item to the worker after fixing the cause?",
+    "relevant": [
+      "P13"
+    ]
+  },
+  {
+    "id": "D14",
+    "split": "development",
+    "query": "signature expiration timestamp",
+    "relevant": [
+      "P14"
+    ]
+  },
+  {
+    "id": "T27",
+    "split": "test",
+    "query": "Can a correctly signed message still be too old to accept?",
+    "relevant": [
+      "P14"
+    ]
+  },
+  {
+    "id": "T28",
+    "split": "test",
+    "query": "What happens when the sender clock is more than five minutes ahead?",
+    "relevant": [
+      "P14"
+    ]
+  },
+  {
+    "id": "D15",
+    "split": "development",
+    "query": "transcription output location",
+    "relevant": [
+      "P15"
+    ]
+  },
+  {
+    "id": "T29",
+    "split": "test",
+    "query": "Where does the command-line recording tool save its text?",
+    "relevant": [
+      "P15"
+    ]
+  },
+  {
+    "id": "T30",
+    "split": "test",
+    "query": "Can I choose a destination folder at the transcription prompt?",
+    "relevant": [
+      "P15"
+    ]
+  },
+  {
+    "id": "D16",
+    "split": "development",
+    "query": "transcript overwrite backup",
+    "relevant": [
+      "P16"
+    ]
+  },
+  {
+    "id": "T31",
+    "split": "test",
+    "query": "Why did a second recording replace my previous transcript?",
+    "relevant": [
+      "P16"
+    ]
+  },
+  {
+    "id": "T32",
+    "split": "test",
+    "query": "Can an interrupted transcription leave incomplete text?",
+    "relevant": [
+      "P16"
+    ]
+  },
+  {
+    "id": "D17",
+    "split": "development",
+    "query": "transcription local model download",
+    "relevant": [
+      "P17"
+    ]
+  },
+  {
+    "id": "T33",
+    "split": "test",
+    "query": "Does the first offline transcription need a cached model?",
+    "relevant": [
+      "P17"
+    ]
+  },
+  {
+    "id": "T34",
+    "split": "test",
+    "query": "What controls who can read saved recording text?",
+    "relevant": [
+      "P17"
+    ]
+  },
+  {
+    "id": "D18",
+    "split": "development",
+    "query": "factory role file permissions",
+    "relevant": [
+      "P18"
+    ]
+  },
+  {
+    "id": "T35",
+    "split": "test",
+    "query": "Which agent is allowed to change generated tests?",
+    "relevant": [
+      "P18"
+    ]
+  },
+  {
+    "id": "T36",
+    "split": "test",
+    "query": "Do the factory code restrictions isolate Python at operating-system level?",
+    "relevant": [
+      "P18"
+    ]
+  },
+  {
+    "id": "D19",
+    "split": "development",
+    "query": "factory release checks",
+    "relevant": [
+      "P19"
+    ]
+  },
+  {
+    "id": "T37",
+    "split": "test",
+    "query": "What happens if a refactor breaks previously passing code?",
+    "relevant": [
+      "P19"
+    ]
+  },
+  {
+    "id": "T38",
+    "split": "test",
+    "query": "Does a successful software-factory run automatically merge its patch?",
+    "relevant": [
+      "P19"
+    ]
+  },
+  {
+    "id": "D20",
+    "split": "development",
+    "query": "PostgreSQL row security bypass",
+    "relevant": [
+      "P20"
+    ]
+  },
+  {
+    "id": "T39",
+    "split": "test",
+    "query": "Why can a privileged database connection still see all tenants?",
+    "relevant": [
+      "P20"
+    ]
+  },
+  {
+    "id": "T40",
+    "split": "test",
+    "query": "Does an enabled table policy with no rules permit ordinary reads?",
+    "relevant": [
+      "P20"
+    ]
+  }
+]

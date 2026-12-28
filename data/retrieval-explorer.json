@@ -1,0 +1,322 @@
+[
+  {
+    "id": "T01",
+    "query": "How do I add a new work item?",
+    "BM25_rank": 3,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.6666666666666667,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T02",
+    "query": "What happens if I submit the same task twice?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 2,
+    "delta_rr": -0.5,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T03",
+    "query": "How can I retrieve the next page of work?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T04",
+    "query": "Why is my task list not ordered by when I added tasks?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T05",
+    "query": "Why does a malformed task identifier return a different error from an absent task?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T06",
+    "query": "How do I look up one work item by identifier?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 2,
+    "delta_rr": -0.5,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T07",
+    "query": "Can I change a task name without changing its progress?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T08",
+    "query": "Why does an empty patch body fail?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T09",
+    "query": "Can I undo the removal of a work item?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T10",
+    "query": "Why does deleting the same identifier a second time return 404?",
+    "BM25_rank": 2,
+    "MiniLM_rank": 2,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T11",
+    "query": "Does starting a task execute its description?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T12",
+    "query": "Why can I not start a task that is already running?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T13",
+    "query": "Can I finish work before starting it?",
+    "BM25_rank": 6,
+    "MiniLM_rank": 3,
+    "delta_rr": 0.16666666666666666,
+    "delta_recall": 1.0
+  },
+  {
+    "id": "T14",
+    "query": "How do I reopen a completed task?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T15",
+    "query": "Why can my credential read tasks but not edit them?",
+    "BM25_rank": 2,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.5,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T16",
+    "query": "Which header supplies access to the task API?",
+    "BM25_rank": 9,
+    "MiniLM_rank": 3,
+    "delta_rr": 0.2222222222222222,
+    "delta_recall": 1.0
+  },
+  {
+    "id": "T17",
+    "query": "Must I rewrite stored tasks when upgrading the API?",
+    "BM25_rank": 5,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.8,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T18",
+    "query": "What replaced the pending status in the new interface?",
+    "BM25_rank": 2,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.5,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T19",
+    "query": "Why does reformatting signed JSON break event validation?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T20",
+    "query": "Which bytes must the event authentication code cover?",
+    "BM25_rank": 2,
+    "MiniLM_rank": 2,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T21",
+    "query": "Does an accepted event mean its side effect has already happened?",
+    "BM25_rank": 11,
+    "MiniLM_rank": 3,
+    "delta_rr": 0.3333333333333333,
+    "delta_recall": 1.0
+  },
+  {
+    "id": "T22",
+    "query": "When should an event sender retry after a database failure?",
+    "BM25_rank": 3,
+    "MiniLM_rank": 2,
+    "delta_rr": 0.16666666666666669,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T23",
+    "query": "What if the same event identifier arrives with different content?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T24",
+    "query": "How does repeated delivery avoid repeating the local side effect?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T25",
+    "query": "Why does resending an accepted failed event not process it again?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T26",
+    "query": "How do I return an inbox item to the worker after fixing the cause?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T27",
+    "query": "Can a correctly signed message still be too old to accept?",
+    "BM25_rank": 5,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.8,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T28",
+    "query": "What happens when the sender clock is more than five minutes ahead?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T29",
+    "query": "Where does the command-line recording tool save its text?",
+    "BM25_rank": 3,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.6666666666666667,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T30",
+    "query": "Can I choose a destination folder at the transcription prompt?",
+    "BM25_rank": 3,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.6666666666666667,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T31",
+    "query": "Why did a second recording replace my previous transcript?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T32",
+    "query": "Can an interrupted transcription leave incomplete text?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T33",
+    "query": "Does the first offline transcription need a cached model?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T34",
+    "query": "What controls who can read saved recording text?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T35",
+    "query": "Which agent is allowed to change generated tests?",
+    "BM25_rank": 2,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.5,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T36",
+    "query": "Do the factory code restrictions isolate Python at operating-system level?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T37",
+    "query": "What happens if a refactor breaks previously passing code?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T38",
+    "query": "Does a successful software-factory run automatically merge its patch?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T39",
+    "query": "Why can a privileged database connection still see all tenants?",
+    "BM25_rank": 4,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.75,
+    "delta_recall": 0.0
+  },
+  {
+    "id": "T40",
+    "query": "Does an enabled table policy with no rules permit ordinary reads?",
+    "BM25_rank": 1,
+    "MiniLM_rank": 1,
+    "delta_rr": 0.0,
+    "delta_recall": 0.0
+  }
+]

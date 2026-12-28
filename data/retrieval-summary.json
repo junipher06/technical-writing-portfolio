@@ -1,0 +1,52 @@
+{
+  "BM25": {
+    "n": 40,
+    "recall5": 0.925,
+    "mrr10": 0.7440277777777777,
+    "median_ms": 0.8613500000000001,
+    "p95_ms": 5.282794999999999
+  },
+  "MiniLM": {
+    "n": 40,
+    "recall5": 1.0,
+    "mrr10": 0.8875,
+    "median_ms": 16.94895,
+    "p95_ms": 60.211219999999905
+  },
+  "delta_rr": {
+    "mean": 0.14347222222222222,
+    "bootstrap95": [
+      0.04916666666666667,
+      0.24195486111111106
+    ]
+  },
+  "delta_recall": {
+    "mean": 0.075,
+    "bootstrap95": [
+      0.0,
+      0.175
+    ]
+  },
+  "rank_comparison": {
+    "semantic_wins": 13,
+    "lexical_wins": 2,
+    "ties": 25
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.22000-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 9, GenuineIntel",
+    "index_ms": 2297.22259985283,
+    "corpus_sha256": "74ad3be3362f6d7288f9ee190f62108f6015bd68a661aa709af4e11025380f5c",
+    "model_files": {
+      "models--qdrant--all-MiniLM-L6-v2-onnx/files_metadata.json": "c4bed14dd7e4fadd7a8145467f57bb65e0619ace25f27577257fb506cfebae99",
+      "models--qdrant--all-MiniLM-L6-v2-onnx/blobs/56c8c186de9040d4fea8daac2ca110f9d412bf04": "1b4d8e2a3988377ed8b519a31d8d31025a25f1c5f8606998e8014111438efcd7",
+      "models--qdrant--all-MiniLM-L6-v2-onnx/refs/main": "2cda872f2346efccbb2a4059a2d3288553ce3feda0e22e48efed4dcf561f1ce8",
+      "models--qdrant--all-MiniLM-L6-v2-onnx/snapshots/d13954661f83248295ba75c1ed411eef3b7b936e/config.json": "1b4d8e2a3988377ed8b519a31d8d31025a25f1c5f8606998e8014111438efcd7",
+      "models--qdrant--all-MiniLM-L6-v2-onnx/snapshots/d13954661f83248295ba75c1ed411eef3b7b936e/model.onnx": "bbd7b466f6d58e646fdc2bd5fd67b2f5e93c0b687011bd4548c420f7bd46f0c5",
+      "models--qdrant--all-MiniLM-L6-v2-onnx/snapshots/d13954661f83248295ba75c1ed411eef3b7b936e/special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+      "models--qdrant--all-MiniLM-L6-v2-onnx/snapshots/d13954661f83248295ba75c1ed411eef3b7b936e/tokenizer.json": "851ca67100d372ca3ae031a6abd168f53489eebfd7d89523f35c5c9b4d372c3c",
+      "models--qdrant--all-MiniLM-L6-v2-onnx/snapshots/d13954661f83248295ba75c1ed411eef3b7b936e/tokenizer_config.json": "abda01c8c14c5151ae498aceb30db406d6b91242c394fd88d3b6fd5a63a101e6"
+    }
+  }
+}

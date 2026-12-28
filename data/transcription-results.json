@@ -1,0 +1,36 @@
+[
+  {
+    "case": "valid-synthetic-recording",
+    "exit_code": 0,
+    "expected_success": true
+  },
+  {
+    "case": "repeat-overwrites-existing",
+    "exit_code": 0,
+    "expected_success": true
+  },
+  {
+    "case": "missing-file",
+    "exit_code": 1,
+    "expected_success": false
+  },
+  {
+    "case": "invalid-media",
+    "exit_code": 1,
+    "expected_success": false
+  },
+  {
+    "case": "lazy-segment-failure",
+    "provider": "synthetic stub",
+    "partial_file_remains": true
+  },
+  {
+    "model": "Systran/faster-whisper-base",
+    "cached_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+    "device": "cpu",
+    "compute_type": "int8",
+    "source_sha256": "a7cc3fab935ae48bc4115fa4fa0c3a6ed45d410c4ed5b94727dbf512b0f4be54",
+    "audio_sha256": "54a8bb16299a0341d6a3852a985d98a1737b2f0706525a2ec136c82c77b361e6",
+    "network": "HF_HUB_OFFLINE=1 for real runs"
+  }
+]

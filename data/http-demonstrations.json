@@ -1,0 +1,13 @@
+[
+  {
+    "case": "real_HTTP_SDK",
+    "status": "pass",
+    "seven_operations": true
+  },
+  {
+    "case": "real_HTTP_sender_retry_after_503",
+    "attempts": 2,
+    "final_status": 202,
+    "effects": 1
+  }
+]

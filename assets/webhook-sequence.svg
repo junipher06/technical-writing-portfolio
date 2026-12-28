@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="560" height="260" preserveAspectRatio="xMinYMin meet" viewBox="0 0 560 260" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="560" height="260"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-260)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="44.7265" y="240" style="font-family: Times-Roman; font-size: 11px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,480) scale(1,-1)">Sender</text>
+			<path d="M 60,20 L 60,225 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 3;"/>
+			<text x="240.453" y="240" style="font-family: Times-Roman; font-size: 11px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,480) scale(1,-1)">Receiver</text>
+			<path d="M 260,20 L 260,225 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 3;"/>
+			<text x="434.2555" y="240" style="font-family: Times-Roman; font-size: 11px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,480) scale(1,-1)">SQLite / worker</text>
+			<path d="M 470,20 L 470,225 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 3;"/>
+			<path d="M 60,205 L 260,205 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="260 205, 254.4736 207.3365, 254.4736 202.6635" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="126.484" y="212.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,424) scale(1,-1)">Signed raw body</text>
+			<path d="M 260,165 L 470,165 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="470 165, 464.4736 167.3365, 464.4736 162.6635" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="325.238" y="172.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,344) scale(1,-1)">Commit inbox event</text>
+			<path d="M 470,125 L 260,125 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="260 125, 265.5264 122.6635, 265.5264 127.3365" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="329.243" y="132.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,264) scale(1,-1)">Commit succeeds</text>
+			<path d="M 260,90 L 60,90 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="60 90, 65.52637 87.66349, 65.52637 92.33651" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="121.47999999999999" y="97.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,194) scale(1,-1)">202 durable receipt</text>
+			<path d="M 260,45 L 470,45 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="470 45, 464.4736 47.33651, 464.4736 42.66349" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="310.73" y="52.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,104) scale(1,-1)">Process in later transaction</text>
+			<text x="171.028" y="0" style="font-family: Times-Roman; font-size: 9px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,0) scale(1,-1)">Storage failure: return 503; sender retries the same event ID.</text>
+		</g>
+	</g>
+</svg>

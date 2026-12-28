@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="560" height="275" preserveAspectRatio="xMinYMin meet" viewBox="0 0 560 275" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="560" height="275"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-275)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="5" y="190" width="150" height="65" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="48.599999999999994" y="235" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,470) scale(1,-1)">web.py / cli.py</text>
+			<text x="30.255000000000003" y="220" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,440) scale(1,-1)">entry and local actions</text>
+			<rect x="205" y="190" width="150" height="65" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="236.37" y="235" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,470) scale(1,-1)">runner.py / tasks.py</text>
+			<text x="236.10500000000002" y="220" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,440) scale(1,-1)">workflow controllers</text>
+			<rect x="405" y="190" width="150" height="65" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="455.27" y="235" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,470) scale(1,-1)">provider.py</text>
+			<text x="445.265" y="220" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,440) scale(1,-1)">model transport</text>
+			<rect x="5" y="70" width="150" height="65" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="53.045" y="115" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,230) scale(1,-1)">contracts.py</text>
+			<text x="45.27" y="100" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,200) scale(1,-1)">JSON schemas</text>
+			<rect x="205" y="70" width="150" height="65" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="260.55" y="115" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,230) scale(1,-1)">policy.py</text>
+			<text x="235.815" y="100" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,200) scale(1,-1)">file and AST checks</text>
+			<rect x="405" y="70" width="150" height="65" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="452.345" y="115" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,230) scale(1,-1)">Git + Python</text>
+			<text x="442.76" y="100" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,200) scale(1,-1)">executed checks</text>
+			<path d="M 155,222 L 205,222 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="205 222, 199.4736 224.3365, 199.4736 219.6635" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="163.242" y="229.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,458) scale(1,-1)">dispatch</text>
+			<path d="M 355,222 L 405,222 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="405 222, 399.4736 224.3365, 399.4736 219.6635" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="365.996" y="229.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,458) scale(1,-1)">prompt</text>
+			<path d="M 280,190 L 80,135 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="80 135, 85.94809 134.2125, 84.70901 138.7182" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="144.7335" y="169.5" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,339) scale(1,-1)">validate response</text>
+			<path d="M 280,190 L 280,135 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="280 135, 282.3365 140.5264, 277.6635 140.5264" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="245.9845" y="169.5" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,339) scale(1,-1)">validate proposal</text>
+			<path d="M 342,190 L 480,135 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="480 135, 475.7314 139.2165, 474.0013 134.8755" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="378.735" y="169.5" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,339) scale(1,-1)">runner executes</text>
+			<text x="108.91999999999999" y="30" style="font-family: Times-Roman; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,60) scale(1,-1)">Software: branches and patches. Business tasks: persisted documents and AI reviews.</text>
+		</g>
+	</g>
+</svg>

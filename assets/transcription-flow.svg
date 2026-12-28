@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="560" height="170" preserveAspectRatio="xMinYMin meet" viewBox="0 0 560 170" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="560" height="170"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-170)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="5" y="70" width="150" height="65" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="49.435" y="115" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,230) scale(1,-1)">Recording file</text>
+			<text x="33.045" y="100" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,200) scale(1,-1)">local OS permissions</text>
+			<rect x="205" y="70" width="150" height="65" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="251.38" y="115" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,230) scale(1,-1)">transcribe.py</text>
+			<text x="242.20499999999998" y="100" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,200) scale(1,-1)">base / CPU / int8</text>
+			<rect x="405" y="70" width="150" height="65" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="447.205" y="115" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,230) scale(1,-1)">output/stem.txt</text>
+			<text x="439.71" y="100" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,200) scale(1,-1)">timestamped lines</text>
+			<path d="M 155,102 L 205,102 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="205 102, 199.4736 104.3365, 199.4736 99.66349" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="171.243" y="109.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,218) scale(1,-1)">path</text>
+			<path d="M 355,102 L 405,102 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="405 102, 399.4736 104.3365, 399.4736 99.66349" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="357.995" y="109.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,218) scale(1,-1)">write mode</text>
+			<text x="112.95500000000001" y="30" style="font-family: Times-Roman; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,60) scale(1,-1)">Current working directory determines output. Same stem can replace an earlier file.</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,34 @@
+[
+  {
+    "mutation": "broken_link",
+    "check_failed": true,
+    "evidence": [
+      "broken local link absent.md"
+    ],
+    "restored_pass": true
+  },
+  {
+    "mutation": "invalid_example",
+    "check_failed": true,
+    "evidence": [
+      "invalid Python example"
+    ],
+    "restored_pass": true
+  },
+  {
+    "mutation": "unclosed_fence",
+    "check_failed": true,
+    "evidence": [
+      "unclosed code fence"
+    ],
+    "restored_pass": true
+  },
+  {
+    "mutation": "prose_rule",
+    "check_failed": true,
+    "evidence": [
+      "prohibited production text"
+    ],
+    "restored_pass": true
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "writer_process_exited": true,
+  "first": "202 accepted",
+  "new_process": "202 duplicate\ndone\nalready_done",
+  "pending_event_processed_after_restart": true
+}

@@ -1,0 +1,591 @@
+{
+  "version": "PostgreSQL 17.11 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+  "results": [
+    {
+      "id": "S01",
+      "approach": "application",
+      "expected": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S02",
+      "approach": "application",
+      "expected": [
+        [
+          2,
+          "B"
+        ]
+      ],
+      "observed": [
+        [
+          2,
+          "B"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S03",
+      "approach": "application",
+      "expected": [],
+      "observed": [],
+      "matches_expectation": true
+    },
+    {
+      "id": "S04",
+      "approach": "application",
+      "expected": [],
+      "observed": [],
+      "matches_expectation": true
+    },
+    {
+      "id": "S05",
+      "approach": "application",
+      "expected": [],
+      "observed": [],
+      "matches_expectation": true
+    },
+    {
+      "id": "S06",
+      "approach": "application",
+      "expected": 1,
+      "observed": 1,
+      "matches_expectation": true
+    },
+    {
+      "id": "S07",
+      "approach": "application",
+      "expected": "denied",
+      "observed": "denied",
+      "matches_expectation": true
+    },
+    {
+      "id": "S08",
+      "approach": "application",
+      "expected": 1,
+      "observed": 1,
+      "matches_expectation": true
+    },
+    {
+      "id": "S09",
+      "approach": "application",
+      "expected": 0,
+      "observed": 0,
+      "matches_expectation": true
+    },
+    {
+      "id": "S10",
+      "approach": "application",
+      "expected": 1,
+      "observed": 1,
+      "matches_expectation": true
+    },
+    {
+      "id": "S11",
+      "approach": "application",
+      "expected": 0,
+      "observed": 0,
+      "matches_expectation": true
+    },
+    {
+      "id": "S12",
+      "approach": "application",
+      "expected": "denied",
+      "observed": "denied",
+      "matches_expectation": true
+    },
+    {
+      "id": "S13",
+      "approach": "application",
+      "expected": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S14",
+      "approach": "application",
+      "expected": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S15",
+      "approach": "application",
+      "expected": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S16",
+      "approach": "application",
+      "expected": 1,
+      "observed": 1,
+      "matches_expectation": true
+    },
+    {
+      "id": "S17",
+      "approach": "application",
+      "expected": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S18",
+      "approach": "application",
+      "expected": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S19",
+      "approach": "application",
+      "expected": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S20",
+      "approach": "application",
+      "expected": [
+        [
+          2,
+          "B"
+        ]
+      ],
+      "observed": [
+        [
+          2,
+          "B"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S21",
+      "approach": "application",
+      "expected": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S22",
+      "approach": "application",
+      "expected": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S01",
+      "approach": "rls",
+      "expected": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S02",
+      "approach": "rls",
+      "expected": [
+        [
+          2,
+          "B"
+        ]
+      ],
+      "observed": [
+        [
+          2,
+          "B"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S03",
+      "approach": "rls",
+      "expected": [],
+      "observed": [],
+      "matches_expectation": true
+    },
+    {
+      "id": "S04",
+      "approach": "rls",
+      "expected": [],
+      "observed": [],
+      "matches_expectation": true
+    },
+    {
+      "id": "S05",
+      "approach": "rls",
+      "expected": [],
+      "observed": [],
+      "matches_expectation": true
+    },
+    {
+      "id": "S06",
+      "approach": "rls",
+      "expected": 1,
+      "observed": 1,
+      "matches_expectation": true
+    },
+    {
+      "id": "S07",
+      "approach": "rls",
+      "expected": "denied",
+      "observed": "denied",
+      "sqlstate": "42501",
+      "matches_expectation": true
+    },
+    {
+      "id": "S08",
+      "approach": "rls",
+      "expected": 1,
+      "observed": 1,
+      "matches_expectation": true
+    },
+    {
+      "id": "S09",
+      "approach": "rls",
+      "expected": 0,
+      "observed": 0,
+      "matches_expectation": true
+    },
+    {
+      "id": "S10",
+      "approach": "rls",
+      "expected": 1,
+      "observed": 1,
+      "matches_expectation": true
+    },
+    {
+      "id": "S11",
+      "approach": "rls",
+      "expected": 0,
+      "observed": 0,
+      "matches_expectation": true
+    },
+    {
+      "id": "S12",
+      "approach": "rls",
+      "expected": "denied",
+      "observed": "denied",
+      "sqlstate": "42501",
+      "matches_expectation": true
+    },
+    {
+      "id": "S13",
+      "approach": "rls",
+      "expected": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S14",
+      "approach": "rls",
+      "expected": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S15",
+      "approach": "rls",
+      "expected": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S16",
+      "approach": "rls",
+      "expected": 0,
+      "observed": 0,
+      "matches_expectation": true
+    },
+    {
+      "id": "S17",
+      "approach": "rls",
+      "expected": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S18",
+      "approach": "rls",
+      "expected": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S19",
+      "approach": "rls",
+      "expected": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S20",
+      "approach": "rls",
+      "expected": [
+        [
+          2,
+          "B"
+        ]
+      ],
+      "observed": [
+        [
+          2,
+          "B"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S21",
+      "approach": "rls",
+      "expected": [
+        [
+          2,
+          "B"
+        ]
+      ],
+      "observed": [
+        [
+          2,
+          "B"
+        ]
+      ],
+      "matches_expectation": true
+    },
+    {
+      "id": "S22",
+      "approach": "rls",
+      "expected": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "observed": [
+        [
+          1,
+          "A"
+        ]
+      ],
+      "matches_expectation": true
+    }
+  ]
+}

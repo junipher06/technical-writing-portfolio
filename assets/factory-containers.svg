@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="560" height="300" preserveAspectRatio="xMinYMin meet" viewBox="0 0 560 300" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="560" height="300"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-300)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="5" y="205" width="145" height="65" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="59.165" y="250" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,500) scale(1,-1)">Browser</text>
+			<text x="27.489999999999995" y="235" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,470) scale(1,-1)">HTML CSS JavaScript</text>
+			<rect x="205" y="205" width="150" height="65" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="247.21" y="250" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,500) scale(1,-1)">Python service</text>
+			<text x="233.325" y="235" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,470) scale(1,-1)">local HTTP controller</text>
+			<rect x="405" y="205" width="150" height="65" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="447.21" y="250" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,500) scale(1,-1)">Local CLI child</text>
+			<text x="449.155" y="235" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,470) scale(1,-1)">or remote API</text>
+			<path d="M 150,237 L 205,237 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="205 237, 199.4736 239.3365, 199.4736 234.6635" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="146.4905" y="244.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,488) scale(1,-1)">loopback HTTP</text>
+			<path d="M 355,237 L 405,237 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="405 237, 399.4736 239.3365, 399.4736 234.6635" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="348.491" y="244.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,488) scale(1,-1)">JSON / process</text>
+			<rect x="5" y="65" width="145" height="70" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="29.15" y="115" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,230) scale(1,-1)">Tracker CLI to SQLite</text>
+			<text x="44.434999999999995" y="100" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,200) scale(1,-1)">project records</text>
+			<rect x="205" y="65" width="150" height="70" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="237.21" y="115" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,230) scale(1,-1)">Software worktrees</text>
+			<text x="244.155" y="100" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,200) scale(1,-1)">or business files</text>
+			<rect x="405" y="65" width="150" height="70" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="442.77" y="115" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,230) scale(1,-1)">Child commands</text>
+			<text x="446.095" y="100" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,200) scale(1,-1)">Python Ruff Git</text>
+			<text x="37.2605" y="148" style="font-family: Times-Roman; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,296) scale(1,-1)">Independent data path</text>
+			<path d="M 280,205 L 280,135 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="280 135, 282.3365 140.5264, 277.6635 140.5264" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="271.999" y="177.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,354) scale(1,-1)">files</text>
+			<path d="M 355,205 L 480,135 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="480 135, 476.3198 139.7388, 474.0366 135.6616" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="389.24" y="177.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,354) scale(1,-1)">spawn checks</text>
+			<text x="102.535" y="25" style="font-family: Times-Roman; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,50) scale(1,-1)">Tracker CLI uses SQLite. Browser preview uses fixed data. Git applies to software only.</text>
+		</g>
+	</g>
+</svg>

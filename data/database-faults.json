@@ -1,0 +1,69 @@
+{
+  "version": "PostgreSQL 17.11 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+  "faults": [
+    {
+      "id": "F01",
+      "symptom": "Unavailable endpoint",
+      "sqlstate": null,
+      "error": "connection timeout expired",
+      "recovery": 1,
+      "recovered": true
+    },
+    {
+      "id": "F02",
+      "symptom": "Password authentication failed",
+      "sqlstate": null,
+      "error": "connection failed: connection to server at \"127.0.0.1\", port 55439 failed: FATAL:  password authentication failed for user \"lab_login\"",
+      "recovery": null,
+      "recovered": true
+    },
+    {
+      "id": "F03",
+      "symptom": "Permission denied for table items",
+      "sqlstate": "42501",
+      "error": "permission denied for table items",
+      "recovery": 1,
+      "recovered": true
+    },
+    {
+      "id": "F04",
+      "symptom": "Relation does not exist",
+      "sqlstate": "42P01",
+      "error": "relation \"faults.missing\" does not exist\nLINE 1: SELECT * FROM faults.missing\n                      ^",
+      "recovery": 1,
+      "recovered": true
+    },
+    {
+      "id": "F05",
+      "symptom": "Current transaction is aborted",
+      "sqlstate": "25P02",
+      "error": "current transaction is aborted, commands ignored until end of transaction block",
+      "recovery": 1,
+      "recovered": true
+    },
+    {
+      "id": "F06",
+      "symptom": "Canceling statement due to statement timeout",
+      "sqlstate": "57014",
+      "error": "canceling statement due to statement timeout",
+      "recovery": 1,
+      "recovered": true
+    },
+    {
+      "id": "F07",
+      "symptom": "Canceling statement due to lock timeout",
+      "sqlstate": "55P03",
+      "error": "canceling statement due to lock timeout\nCONTEXT:  while updating tuple (0,1) in relation \"items\"",
+      "recovery": "fixture",
+      "recovered": true
+    },
+    {
+      "id": "F08",
+      "symptom": "Column does not exist",
+      "sqlstate": "42703",
+      "error": "column \"title\" does not exist\nLINE 1: SELECT title FROM faults.items\n               ^",
+      "recovery": "fixture",
+      "recovered": true
+    }
+  ]
+}

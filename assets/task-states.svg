@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="560" height="105" preserveAspectRatio="xMinYMin meet" viewBox="0 0 560 105" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="560" height="105"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-105)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="10" y="25" width="140" height="55" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="62.209999999999994" y="60" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,120) scale(1,-1)">pending</text>
+			<rect x="210" y="25" width="140" height="55" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="263.325" y="60" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,120) scale(1,-1)">running</text>
+			<rect x="410" y="25" width="140" height="55" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="468.88" y="60" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,120) scale(1,-1)">done</text>
+			<path d="M 150,52 L 210,52 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="210 52, 204.4736 54.33651, 204.4736 49.66349" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="171.2475" y="59.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,118) scale(1,-1)">start</text>
+			<path d="M 350,52 L 410,52 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="410 52, 404.4736 54.33651, 404.4736 49.66349" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="361.7435" y="59.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,118) scale(1,-1)">complete</text>
+		</g>
+	</g>
+</svg>

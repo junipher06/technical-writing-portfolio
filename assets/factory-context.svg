@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="560" height="220" preserveAspectRatio="xMinYMin meet" viewBox="0 0 560 220" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="560" height="220"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-220)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="5" y="90" width="130" height="65" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="43.045" y="135" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,270) scale(1,-1)">Local owner</text>
+			<text x="37.214999999999996" y="120" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,240) scale(1,-1)">browser or CLI</text>
+			<rect x="205" y="90" width="150" height="65" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="242.485" y="135" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,270) scale(1,-1)">Python controller</text>
+			<text x="231.925" y="120" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,240) scale(1,-1)">local provider adapter</text>
+			<rect x="425" y="90" width="130" height="65" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="446.93" y="135" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,270) scale(1,-1)">Provider CLI or API</text>
+			<text x="452.48" y="120" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,240) scale(1,-1)">structured output</text>
+			<path d="M 135,122 L 205,122 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="205 122, 199.4736 124.3365, 199.4736 119.6635" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="159.497" y="129.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,258) scale(1,-1)">ticket</text>
+			<path d="M 355,122 L 425,122 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="425 122, 419.4736 124.3365, 419.4736 119.6635" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="367.2435" y="129.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,258) scale(1,-1)">role prompt</text>
+			<path d="M 425,95 L 355,95 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="355 95, 360.5264 92.66349, 360.5264 97.33651" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="377.9985" y="102.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,204) scale(1,-1)">JSON</text>
+			<rect x="205" y="0" width="150" height="55" style="stroke: rgb(16%,16%,15%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,93%); fill-rule: evenodd;"/>
+			<text x="239.71" y="35" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,70) scale(1,-1)">Software worktree</text>
+			<text x="228.59" y="20" style="font-family: Helvetica; font-size: 10px;fill: rgb(16%,16%,15%); stroke:none;" transform="translate(0,40) scale(1,-1)">or business documents</text>
+			<path d="M 280,90 L 280,55 Z" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="280 55, 282.3365 60.52637, 277.6635 60.52637" style="stroke: rgb(38%,38%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,38%,36%); fill-rule: evenodd;"/>
+			<text x="244.225" y="79.5" style="font-family: Helvetica; font-size: 9px;fill: rgb(38%,38%,36%); stroke:none;" transform="translate(0,159) scale(1,-1)">bounded changes</text>
+			<rect x="183" y="0" width="188" height="181" style="stroke: rgb(38%,38%,35%); stroke-linecap: butt; stroke-width: 1; fill: none; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<text x="227.79" y="193" style="font-family: Times-Roman; font-size: 10px;fill: rgb(38%,38%,35%); stroke:none;" transform="translate(0,386) scale(1,-1)">Local execution boundary</text>
+		</g>
+	</g>
+</svg>

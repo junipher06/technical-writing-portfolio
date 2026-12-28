@@ -1,0 +1,688 @@
+[
+  {
+    "method": "POST",
+    "path": "/v1/tasks",
+    "status": 201,
+    "body": {
+      "id": "c0b8f9f8-84c0-4678-882e-eef19f87c709",
+      "title": "Review guide",
+      "status": "pending"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/tasks",
+    "status": 200,
+    "body": [
+      {
+        "id": "c0b8f9f8-84c0-4678-882e-eef19f87c709",
+        "title": "Review guide",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709",
+    "status": 200,
+    "body": {
+      "id": "c0b8f9f8-84c0-4678-882e-eef19f87c709",
+      "title": "Review guide",
+      "status": "pending"
+    }
+  },
+  {
+    "method": "PATCH",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709",
+    "status": 200,
+    "body": {
+      "id": "c0b8f9f8-84c0-4678-882e-eef19f87c709",
+      "title": "Updated guide",
+      "status": "pending"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709/start",
+    "status": 200,
+    "body": {
+      "id": "c0b8f9f8-84c0-4678-882e-eef19f87c709",
+      "title": "Updated guide",
+      "status": "running"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709/complete",
+    "status": 200,
+    "body": {
+      "id": "c0b8f9f8-84c0-4678-882e-eef19f87c709",
+      "title": "Updated guide",
+      "status": "done"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709/complete",
+    "status": 409,
+    "body": {
+      "error": {
+        "code": "invalid_transition",
+        "message": "invalid transition"
+      }
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709",
+    "status": 204,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709",
+    "status": 404,
+    "body": {
+      "error": {
+        "code": "task_not_found",
+        "message": "task not found"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/tasks",
+    "status": 401,
+    "body": {
+      "error": {
+        "code": "missing_or_invalid_token",
+        "message": "missing or invalid token"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/tasks",
+    "status": 403,
+    "body": {
+      "error": {
+        "code": "read_only_token",
+        "message": "read only token"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/tasks",
+    "status": 401,
+    "body": {
+      "error": {
+        "code": "missing_or_invalid_token",
+        "message": "missing or invalid token"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709",
+    "status": 401,
+    "body": {
+      "error": {
+        "code": "missing_or_invalid_token",
+        "message": "missing or invalid token"
+      }
+    }
+  },
+  {
+    "method": "PATCH",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709",
+    "status": 401,
+    "body": {
+      "error": {
+        "code": "missing_or_invalid_token",
+        "message": "missing or invalid token"
+      }
+    }
+  },
+  {
+    "method": "PATCH",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709",
+    "status": 403,
+    "body": {
+      "error": {
+        "code": "read_only_token",
+        "message": "read only token"
+      }
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709",
+    "status": 401,
+    "body": {
+      "error": {
+        "code": "missing_or_invalid_token",
+        "message": "missing or invalid token"
+      }
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709",
+    "status": 403,
+    "body": {
+      "error": {
+        "code": "read_only_token",
+        "message": "read only token"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709/start",
+    "status": 401,
+    "body": {
+      "error": {
+        "code": "missing_or_invalid_token",
+        "message": "missing or invalid token"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709/start",
+    "status": 403,
+    "body": {
+      "error": {
+        "code": "read_only_token",
+        "message": "read only token"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709/complete",
+    "status": 401,
+    "body": {
+      "error": {
+        "code": "missing_or_invalid_token",
+        "message": "missing or invalid token"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/tasks/c0b8f9f8-84c0-4678-882e-eef19f87c709/complete",
+    "status": 403,
+    "body": {
+      "error": {
+        "code": "read_only_token",
+        "message": "read only token"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/tasks",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_request",
+        "message": "Request does not match the operation schema"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/tasks?limit=0",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_request",
+        "message": "Request does not match the operation schema"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/tasks/invalid",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_task_id",
+        "message": "invalid task id"
+      }
+    }
+  },
+  {
+    "method": "PATCH",
+    "path": "/v1/tasks/invalid",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_task_id",
+        "message": "invalid task id"
+      }
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/v1/tasks/invalid",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_task_id",
+        "message": "invalid task id"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/tasks/invalid/start",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_task_id",
+        "message": "invalid task id"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/tasks/invalid/complete",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_task_id",
+        "message": "invalid task id"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/tasks",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_request",
+        "message": "Request does not match the operation schema"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/tasks",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_request",
+        "message": "Request does not match the operation schema"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/tasks",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_request",
+        "message": "Request does not match the operation schema"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/tasks?limit=51",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_request",
+        "message": "Request does not match the operation schema"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks",
+    "status": 201,
+    "body": {
+      "id": "c63e761e-ff94-4253-98b3-f3e5c8eed715",
+      "summary": "Review guide",
+      "state": "queued"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v2/tasks",
+    "status": 200,
+    "body": [
+      {
+        "id": "c63e761e-ff94-4253-98b3-f3e5c8eed715",
+        "summary": "Review guide",
+        "state": "queued"
+      }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715",
+    "status": 200,
+    "body": {
+      "id": "c63e761e-ff94-4253-98b3-f3e5c8eed715",
+      "summary": "Review guide",
+      "state": "queued"
+    }
+  },
+  {
+    "method": "PATCH",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715",
+    "status": 200,
+    "body": {
+      "id": "c63e761e-ff94-4253-98b3-f3e5c8eed715",
+      "summary": "Updated guide",
+      "state": "queued"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715/start",
+    "status": 200,
+    "body": {
+      "id": "c63e761e-ff94-4253-98b3-f3e5c8eed715",
+      "summary": "Updated guide",
+      "state": "active"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715/complete",
+    "status": 200,
+    "body": {
+      "id": "c63e761e-ff94-4253-98b3-f3e5c8eed715",
+      "summary": "Updated guide",
+      "state": "complete"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715/complete",
+    "status": 409,
+    "body": {
+      "error": {
+        "code": "invalid_transition",
+        "message": "invalid transition"
+      }
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715",
+    "status": 204,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715",
+    "status": 404,
+    "body": {
+      "error": {
+        "code": "task_not_found",
+        "message": "task not found"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks",
+    "status": 401,
+    "body": {
+      "error": {
+        "code": "missing_or_invalid_token",
+        "message": "missing or invalid token"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks",
+    "status": 403,
+    "body": {
+      "error": {
+        "code": "read_only_token",
+        "message": "read only token"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v2/tasks",
+    "status": 401,
+    "body": {
+      "error": {
+        "code": "missing_or_invalid_token",
+        "message": "missing or invalid token"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715",
+    "status": 401,
+    "body": {
+      "error": {
+        "code": "missing_or_invalid_token",
+        "message": "missing or invalid token"
+      }
+    }
+  },
+  {
+    "method": "PATCH",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715",
+    "status": 401,
+    "body": {
+      "error": {
+        "code": "missing_or_invalid_token",
+        "message": "missing or invalid token"
+      }
+    }
+  },
+  {
+    "method": "PATCH",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715",
+    "status": 403,
+    "body": {
+      "error": {
+        "code": "read_only_token",
+        "message": "read only token"
+      }
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715",
+    "status": 401,
+    "body": {
+      "error": {
+        "code": "missing_or_invalid_token",
+        "message": "missing or invalid token"
+      }
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715",
+    "status": 403,
+    "body": {
+      "error": {
+        "code": "read_only_token",
+        "message": "read only token"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715/start",
+    "status": 401,
+    "body": {
+      "error": {
+        "code": "missing_or_invalid_token",
+        "message": "missing or invalid token"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715/start",
+    "status": 403,
+    "body": {
+      "error": {
+        "code": "read_only_token",
+        "message": "read only token"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715/complete",
+    "status": 401,
+    "body": {
+      "error": {
+        "code": "missing_or_invalid_token",
+        "message": "missing or invalid token"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks/c63e761e-ff94-4253-98b3-f3e5c8eed715/complete",
+    "status": 403,
+    "body": {
+      "error": {
+        "code": "read_only_token",
+        "message": "read only token"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_request",
+        "message": "Request does not match the operation schema"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v2/tasks?limit=0",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_request",
+        "message": "Request does not match the operation schema"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v2/tasks/invalid",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_task_id",
+        "message": "invalid task id"
+      }
+    }
+  },
+  {
+    "method": "PATCH",
+    "path": "/v2/tasks/invalid",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_task_id",
+        "message": "invalid task id"
+      }
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/v2/tasks/invalid",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_task_id",
+        "message": "invalid task id"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks/invalid/start",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_task_id",
+        "message": "invalid task id"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks/invalid/complete",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_task_id",
+        "message": "invalid task id"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_request",
+        "message": "Request does not match the operation schema"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_request",
+        "message": "Request does not match the operation schema"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v2/tasks",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_request",
+        "message": "Request does not match the operation schema"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v2/tasks?limit=51",
+    "status": 422,
+    "body": {
+      "error": {
+        "code": "invalid_request",
+        "message": "Request does not match the operation schema"
+      }
+    }
+  }
+]
